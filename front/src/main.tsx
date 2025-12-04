@@ -1,13 +1,12 @@
 import { createRoot } from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
-// import "./index.css";
 import App from "./App.tsx";
-import { MantineProvider } from "@mantine/core";
+import AuthProvider from "./context/AuthProvider.tsx";
 
 createRoot(document.getElementById("root")!).render(
-  <MantineProvider withGlobalStyles withNormalizeCSS>
-    <BrowserRouter>
-      <App />
-    </BrowserRouter>
-  </MantineProvider>
+  <AuthProvider>
+      <BrowserRouter>
+        <App />
+      </BrowserRouter>
+  </AuthProvider>
 );

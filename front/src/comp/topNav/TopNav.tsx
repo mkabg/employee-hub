@@ -6,9 +6,9 @@ export default function TopNav() {
         <nav>
             <ul>
                 <li><Link to='/'>Home</Link></li>
-                <li><Link to='login'>Login</Link></li>
-                <li><Link to='employy'>Employy</Link></li>
-                {/* <li><Link></Link></li> */}
+                <li><Link to='/login'>Login</Link></li>
+                <li><Link to='/employees'>Employees</Link></li>
+                {/* <li><Link to='/employee/:id'>Employee</Link></li> */}
             </ul>
         </nav>
     </div>
